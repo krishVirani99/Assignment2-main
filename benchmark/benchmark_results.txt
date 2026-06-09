@@ -1,0 +1,13 @@
+Benchmark: loop vs vectorised NumPy
+===================================
+Samples: 100000
+Features: 20
+
+Loop accuracy time:       0.009253 sec | value=0.5019
+Vectorised accuracy time: 0.000154 sec | value=0.5019
+Accuracy speed-up:        59.91x
+
+Loop mean time:           1.498181 sec
+Vectorised mean time:     0.014687 sec
+Mean speed-up:            102.01x
+Mean values close:        True
